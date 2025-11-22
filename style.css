@@ -1,0 +1,99 @@
+:root {
+  --headline: #e1624f;
+  --primary-text: #1b1b1b;
+  --secondary-text: #333;
+  --blue: #0c51a7;
+  --purple: #591b98;
+  --pink: #e5245e;
+  --orange: #e95e10;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Open Sans", sans-serif;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  background-color: #f5f4f0;
+  padding: 88px 80px 137px 80px;
+}
+
+#container {
+}
+
+#title-page p {
+  color: var(--headline);
+  font-size: 16px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+#title-page h1 {
+  color: var(--primary-text);
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+#image-desc img {
+  width: 100%;
+  height: 660px;
+  border-radius: 28px;
+  margin-bottom: 24px;
+}
+
+#image-desc p {
+  font-size: 16px;
+  font-weight: lighter;
+  text-align: center;
+  font-style: italic;
+}
+
+#image-desc {
+  margin-bottom: 40px;
+}
+
+main {
+  border-top: 1px solid #b3b3b3;
+}
+
+#title-list {
+  margin: 64px 0;
+}
+
+#title-list span  {
+  color: var(--headline);
+  font-size: 16px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+#title-list h2 {
+    color: var(--primary-text);
+    font-size: 32px;
+    font-weight: bold;
+    margin-top: 2px;
+}
+
+#title-list p {
+    color: var(--secondary-text);
+    font-size: 16px;
+    font-weight: inherit;
+    text-align: left;
+    margin-top: 8px;
+}
+
+.card-travel img {
+    width: 100%;
+    border-radius: 28px;
+}
+
+.card-travel h3 {
+    color: var(--primary-text);
+    font-size: 28px;
+    font-weight: bold;
+}
